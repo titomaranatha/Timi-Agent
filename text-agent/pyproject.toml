@@ -1,0 +1,16 @@
+[project]
+name = "text-agent"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.168.0",
+    "fastembed>=0.9.1",
+    "langchain>=1.6.0",
+    "langchain-anthropic>=1.9.1",
+    "langchain-chroma>=1.2.0",
+    "langchain-community>=0.4.2",
+    "langchain-text-splitters>=1.2.0",
+    "pypdf>=7.3.1",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.56.0",
+]

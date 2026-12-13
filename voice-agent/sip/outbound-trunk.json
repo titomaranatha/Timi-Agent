@@ -1,0 +1,7 @@
+{
+  "trunk": {
+    "name": "Twilio outbound - Tito Systems",
+    "address": "your-trunk-name.pstn.twilio.com",
+    "numbers": ["+1XXXXXXXXXX"]
+  }
+}

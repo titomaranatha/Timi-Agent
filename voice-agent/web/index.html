@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talk to Timi - Tito Systems</title>
+  <style>
+    body { font-family: system-ui, sans-serif; text-align: center; padding: 80px 16px;
+           background: #0f172a; color: #e2e8f0; }
+    h1 { margin-bottom: 4px; }
+    p.tag { color: #94a3b8; margin-top: 0; }
+    button { font-size: 20px; padding: 14px 28px; margin: 8px; border: 0;
+             border-radius: 999px; cursor: pointer; }
+    #call { background: #22c55e; color: #052e16; }
+    #hangup { background: #ef4444; color: white; }
+    button:disabled { opacity: .4; cursor: default; }
+  </style>
+</head>
+<body>
+  <h1>Tito Systems</h1>
+  <p class="tag">AI Automation · AI Agents · Workflow Engineering · Business Systems</p>
+  <p id="status">Press Call to talk to Timi, our AI assistant.</p>
+  <button id="call">Call</button>
+  <button id="hangup" disabled>Hang up</button>
+  <script src="https://cdn.jsdelivr.net/npm/livekit-client@2/dist/livekit-client.umd.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

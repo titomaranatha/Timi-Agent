@@ -1,0 +1,7 @@
+{
+  "dispatch_rule": {
+    "name": "Phone calls to Timi",
+    "rule": { "dispatchRuleIndividual": { "roomPrefix": "call-" } },
+    "roomConfig": { "agents": [{ "agentName": "timi" }] }
+  }
+}
